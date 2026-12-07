@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+<rss version="2.0"
+     xmlns:dc="http://purl.org/dc/elements/1.1/"
+     xmlns:dcterms="http://purl.org/dc/terms/"
+     xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>My new blog!</title>
+  <link>https://www.evan-c-dibona.github.org/</link>
+  <atom:link href="https://www.evan-c-dibona.github.org/" rel="self" type="application/rss+xml"/>
+  <description>My new blog!</description>
+  <generator>staticsite</generator>
+  <pubDate>Sun, 06 Dec 2026 02:52:32 -0000</pubDate>
+  <item>
+    <title>Evan&#39;s Site</title>
+    <guid>https://www.evan-c-dibona.github.org/</guid>
+    <link>https://www.evan-c-dibona.github.org/</link>
+    
+    <pubDate>Sun, 06 Dec 2026 02:52:32 -0000</pubDate>
+    <dcterms:modified>2026-12-05T21:52:32-05:00</dcterms:modified>
+    <description>
+      
+      &lt;h2&gt;Hi there 👋&lt;/h2&gt;
+&lt;!--
+**evan-c-dibona/evan-c-dibona** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
+Here are some ideas to get you started:
+
+- 🔭 I’m currently working on ...
+- 🌱 I’m currently learning ...
+- 👯 I’m looking to collaborate on ...
+- 🤔 I’m looking for help with ...
+- 💬 Ask me about ...
+- 📫 How to reach me: ...
+- 😄 Pronouns: ...
+- ⚡ Fun fact: ...
+--&gt;
+    </description>
+  </item><item>
+    <title>About Me</title>
+    <guid>https://www.evan-c-dibona.github.org/about</guid>
+    <link>https://www.evan-c-dibona.github.org/about</link>
+    
+    <pubDate>Sun, 06 Dec 2026 01:30:05 -0000</pubDate>
+    <dcterms:modified>2026-12-05T20:30:05-05:00</dcterms:modified>
+    <description>
+      
+      &lt;p&gt;My name is Evan DiBona. I&#39;m a paralegal student trying to get my first job in law. Whether that&#39;s an assistant role, paralegal, or something else time will tell.&lt;/p&gt;
+    </description>
+  </item><item>
+    <title>A Paralegal Adventure Into Causality: Part One - The Question</title>
+    <guid>https://www.evan-c-dibona.github.org/blog/apaic/01-the-question</guid>
+    <link>https://www.evan-c-dibona.github.org/blog/apaic/01-the-question</link>
+    
+    <pubDate>Thu, 03 Dec 2026 22:00:00 -0000</pubDate>
+    <dcterms:modified>2026-12-03T17:00:00-05:00</dcterms:modified>
+    <description>
+      
+      &lt;h2&gt;&#34;To what extent, in Greensboro, does the opposition of local residents affect the recommendations of the city&#39;s Zoning Commission?&#34;&lt;/h2&gt;
+&lt;p&gt;There are political sides to this topic which I won&#39;t be addressing in this article. Instead I would like to look objectively at the measurable effect of community opposition.&lt;/p&gt;
+&lt;p&gt;My starting belief is that community opposition has no effect on the recommendation unless there is a major flaw in the developer&#39;s plan, because his potential profit will prevent him from backing down, and the city has a strong interest in continued economic growth.&lt;/p&gt;
+&lt;h2&gt;Working Hypothesis&lt;/h2&gt;
+&lt;p&gt;My initial hypothesis was something along the lines of &#34;change is inevitable.&#34; With that viewpoint, rooted in opinions of local residents, comes a certain level of despair. Which is hardly a useful way to frame an investigation. Instead of looking for the exceptions to inevitable progress, I&#39;ve chosen to look at how an initial application is adapted by the forces of opposition during its journey.&lt;/p&gt;
+&lt;p&gt;So my current hypothesis becomes more of a metaphor. I think opposition to a zoning request is like an opposing magnet or a boulder in a river. The opposition changes the terrain which a developer must navigate. This may or may not affect the request&#39;s destination but it will certainly affect its path. Which in turn affects the amount of energy a developer expends.&lt;/p&gt;
+&lt;h2&gt;Scope&lt;/h2&gt;
+&lt;p&gt;First and foremost, the scope of this project is limited to the published agendas, staff reports, site summaries, and meeting minutes of the Greensboro Zoning Commission. These have all been verified and located for the relevant period.&lt;/p&gt;
+&lt;p&gt;In this initial exploration I will begin with 24 cases to keep things manageable until I can automate the parsing and measuring of the data. At that point I would like the scope to expand to every case of this past year.&lt;/p&gt;
+&lt;p&gt;The rest of the scope is defined by the question I opened with.&lt;/p&gt;
+&lt;h3&gt;Definitions&lt;/h3&gt;
+&lt;p&gt;major flaw
+    : An element which could compromise the integrity of the entire application.
+opposition
+    : Community opposition, whether individual or as groups. Right now this is only being measured by formal remarks on the record.
+&lt;a href=&#34;https://www.thefreedictionary.com/counterfactual&#34;&gt;counterfactual&lt;/a&gt;
+    : (Logic) expressing what has not happened but could, would, or might under differing conditions.&lt;/p&gt;
+&lt;h2&gt;Causal Rung of the Ladder&lt;/h2&gt;
+&lt;p&gt;Judea Pearl, a father of our modern thinking about causal modeling, uses the image of a ladder to represent the levels of causal reasoning. The first rung represents association, the second interventions, and the third counterfactuals.&lt;/p&gt;
+&lt;p&gt;When I finished &#39;Causal AI&#39; (Robert Osazuwa Ness) I took this to mean that I must find associations first and then apply a causal analysis. However other content I&#39;m reading suggests that I may have understood this progression incorrectly. The question I have posed may in fact be reasoning at level two.&lt;/p&gt;
+&lt;p&gt;However, I will be mostly focused on association for the next couple of steps. The raw material of associations and statistical analysis is a necessary building block for a causal model.&lt;/p&gt;
+&lt;p&gt;If my understanding is correct, I will be applying a formal method to these associations and my own speculation in order to extract conclusions about cause and effect. As Pearl&#39;s writing on this is widely referenced and has become something of a standard, I&#39;ll begin there.&lt;/p&gt;
+&lt;h2&gt;Next Steps&lt;/h2&gt;
+&lt;p&gt;The first is obvious. Download all of the data I&#39;ve identified for the 24 cases I&#39;ve selected. After that I must read samples of it. Follow a couple of cases through and take notes on datapoints which might be extracted from these documents as I go. I also want to consider adding negotiation and a litigation fund as latent variables, and contemplate what it would take to have multiple paths —  and their associated costs — represented in my model.&lt;/p&gt;
+    </description>
+  </item>
+  </channel>
+</rss>
