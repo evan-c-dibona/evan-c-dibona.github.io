@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 
 SRC="/mnt/chromeos/PlayFiles/Documents/Pisé"
-DEST="$HOME/evans-page/blog"
+DEST="$HOME/evan-c-dibona.github.io/blog"
 
 rm -fr "${DEST:?}"/apaic
 cp -r "$SRC"/apaic "$DEST"/apaic
